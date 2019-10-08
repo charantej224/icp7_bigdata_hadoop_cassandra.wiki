@@ -17,7 +17,7 @@ select last_name, salary from employees;
 ## Problem 5 : Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.  
 select last_name,salary,manager_id from employees where salary = 45000;  
 
-Screen Shot for the Problems:  
+## Screen Shot for the Problems:  
 ![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2014-48-31.png)  
 ![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2014-49-00.png)  
 
