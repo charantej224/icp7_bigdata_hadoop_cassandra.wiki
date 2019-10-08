@@ -21,3 +21,6 @@ select last_name,salary,manager_id from employees where salary = 45000;
 ![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2014-48-31.png)  
 ![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2014-49-00.png)  
 
+### References:
+Cassandra documentatation : http://cassandra.apache.org/doc/latest/
+https://docs.datastax.com/en/archived/cassandra/3.0/
