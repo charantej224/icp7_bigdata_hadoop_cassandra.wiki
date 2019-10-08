@@ -1,6 +1,9 @@
 # Hadoop Cassandra
 Cassandra is NOSQL database which is higly scalable and efficient in handling huge amounts of data over distrubuted low cost machine. Replication factor with in cassandra helps to ensure there would be no downtime during the scaling of the system and even in system failures. 
 
+Creating a namespace :  
+![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2015-02-23.png)  
+
 Creating a table (with name space created):  
 
 ![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2014-46-57.png)  
