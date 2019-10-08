@@ -1,6 +1,12 @@
 # Hadoop Cassandra
 Cassandra is NOSQL database which is higly scalable and efficient in handling huge amounts of data over distrubuted low cost machine. Replication factor with in cassandra helps to ensure there would be no downtime during the scaling of the system and even in system failures. 
 
+## Requirements on Ubuntu 18.04
+1. Java
+2. Python
+3. Cassandra
+4. apt
+
 ## Installation Procedure:  
 1. Install Oracle JDK8.  
    Check Version of Oracle installed java -version  
