@@ -1,7 +1,7 @@
 # Hadoop Cassandra
 Cassandra is NOSQL database which is higly scalable and efficient in handling huge amounts of data over distrubuted low cost machine. Replication factor with in cassandra helps to ensure there would be no downtime during the scaling of the system and even in system failures. 
 
-Installations Procedure:  
+## Installation Procedure:  
 1. Install Oracle JDK8.  
    Check Version of Oracle installed java -version  
 2. Install Python 2.7  
