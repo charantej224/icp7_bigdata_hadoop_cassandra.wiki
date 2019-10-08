@@ -1,3 +1,6 @@
+# Hadoop Cassandra
+Cassandra is NOSQL database which is higly scalable and efficient in handling huge amounts of data over distrubuted low cost machine. Replication factor with in cassandra helps to ensure there would be no downtime during the scaling of the system and even in system failures. 
+
 ## Problem 1 : List the empID,ename,jobtitle,and hiredate of employee from the employee table.  
 select employee_id,last_name,job_title,hire_date from employees;  
 ## Problem 2 : List the name,salary of the employees who are clerks.  
