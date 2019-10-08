@@ -1,6 +1,23 @@
 # Hadoop Cassandra
 Cassandra is NOSQL database which is higly scalable and efficient in handling huge amounts of data over distrubuted low cost machine. Replication factor with in cassandra helps to ensure there would be no downtime during the scaling of the system and even in system failures. 
 
+Installations Procedure:  
+1. Install Oracle JDK8.  
+   Check Version of Oracle installed java -version  
+2. Install Python 2.7  
+   Check Python version using Python shell command.  
+3. add application manager for ubuntu -   
+   echo "deb http://www.apache.org/dist/cassandra/debian 36x main" | sudo tee -a   
+ /etc/apt/sources.list.d/cassandra.sources.list  
+4. adding keys to application manager.  
+   curl https://www.apache.org/dist/cassandra/KEYS | sudo apt-key add -  
+5. application manager udpate to get the utilities  
+   sudo apt-get update  
+6. install cassandra as follows  
+   sudo apt-get install cassandra  
+7. check the status of the cassandra node.  
+   nodetool status  
+
 Creating a namespace :  
 ![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2015-02-23.png)  
 
