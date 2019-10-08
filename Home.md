@@ -1,6 +1,11 @@
 # Hadoop Cassandra
 Cassandra is NOSQL database which is higly scalable and efficient in handling huge amounts of data over distrubuted low cost machine. Replication factor with in cassandra helps to ensure there would be no downtime during the scaling of the system and even in system failures. 
 
+Creating a table (with name space created):  
+
+![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2014-46-57.png)  
+![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2014-48-00.png)  
+
 ## Problem 1 : List the empID,ename,jobtitle,and hiredate of employee from the employee table.  
 select employee_id,last_name,job_title,hire_date from employees;  
 ## Problem 2 : List the name,salary of the employees who are clerks.  
@@ -11,3 +16,8 @@ select last_name,job_title,salary from employees where hire_date = '2000-02-18';
 select last_name, salary from employees;  
 ## Problem 5 : Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.  
 select last_name,salary,manager_id from employees where salary = 45000;  
+
+Screen Shot for the Problems:  
+![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2014-48-31.png)  
+![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2014-49-00.png)  
+
