@@ -8,19 +8,24 @@ Creating a table (with name space created):
 
 ## Problem 1 : List the empID,ename,jobtitle,and hiredate of employee from the employee table.  
 select employee_id,last_name,job_title,hire_date from employees;  
+![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2014-54-54.png)  
 ## Problem 2 : List the name,salary of the employees who are clerks.  
 select last_name,salary from employees where job_title = 'CLERK';  
+![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2014-55-02.png)  
 ## Problem 3 : List the name,job,salary of every employee joined on ‘february18,2000’,  
 select last_name,job_title,salary from employees where hire_date = '2000-02-18';  
+![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2014-55-13.png)  
 ## Problem 4 : List name and annual salary of all the employees. - no airthamatic support for cassandra  
 select last_name, salary from employees;  
+![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2014-55-23.png)  
 ## Problem 5 : Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.  
 select last_name,salary,manager_id from employees where salary = 45000;  
+![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2014-55-35.png)  
 
 ## Screen Shot for the Problems:  
 ![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2014-48-31.png)  
 ![](https://github.com/charantej224/icp7_bigdata_hadoop_cassandra/blob/master/images/Screenshot%20from%202019-10-08%2014-49-00.png)  
 
 ### References:
-Cassandra documentatation : http://cassandra.apache.org/doc/latest/
-https://docs.datastax.com/en/archived/cassandra/3.0/
+* Cassandra documentatation : http://cassandra.apache.org/doc/latest/
+* https://docs.datastax.com/en/archived/cassandra/3.0/
